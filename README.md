@@ -4,7 +4,8 @@ I'm an 8th grader who likes building websites, solving programming challenges, a
 
 ### What I'm working on
 
-- 🐕 **DogeHub** — a web hub I'm building for games, movies, AI tools, and web browsing.
+- 🐕 **DogeHub** — a web hub I'm building for games, movies, AI tools, and web browsing (kyotothedoge.vercel.app).
+- 💧 **Aqua Vista** — a custom Frutiger Aero themed mod for Opera GX.
 - 💻 **Youth STEAM Initiative** — I help build our website and work with other students on tech projects for our local community (youthsteaminitiative.org).
 - 🎻 **Whispers of Winter** — an original piece I'm writing for string orchestra.
 
