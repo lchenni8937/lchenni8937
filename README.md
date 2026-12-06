@@ -11,6 +11,6 @@ I'm an 8th grader who likes building websites, solving programming challenges, a
 
 ### What I build with
 
-HTML · CSS · JavaScript · Python
+HTML · CSS · JavaScript · Python · Java
 
 Outside of coding, I'm usually practicing contest math, composing, playing video games, or doing homework way too late at night.
